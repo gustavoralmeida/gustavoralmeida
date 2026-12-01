@@ -71,6 +71,18 @@ Nada disso é configuração improvisada: é software com teste e medição, com
 
 ---
 
+<h3 align="center">Vamos conversar</h3>
+
+<p align="center">
+  Aberto a oportunidades de backend pleno ou sênior, presencial em Paracatu-MG ou remoto.
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/gustavorodrigues-almeida">
+    <img src="https://img.shields.io/badge/LinkedIn-Gustavo_Rodrigues_Almeida-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+</p>
+
 <p align="center">
   <sub>A maior parte do meu código do dia a dia vive em repositórios privados de cliente.<br>
   O gráfico aqui registra a atividade; o conteúdo, por contrato, não dá para abrir.</sub>
